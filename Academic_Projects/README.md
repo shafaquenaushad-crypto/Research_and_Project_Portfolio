@@ -4,13 +4,13 @@ This folder contains selected academic and practical projects completed during m
 
 Projects
 
-1. Biological Dataset Analysis
+1. Biological Dataset Collection
 
-Practical work involving the exploration and interpretation of biological datasets.
+Academic work involving the collection and organisation of biological datasets.
 
-2. NCBI BLAST Sequence Comparison
+2. NCBI BLAST Practice
 
-Sequence similarity analysis using NCBI BLAST, including comparison of the human HBB transcript (NM_000518.5) with a cDNA clone sequence (BC007075.1).
+Practical sequence similarity analysis using NCBI BLAST, including comparison of the human HBB transcript (NM_000518.5) with cDNA clone sequence BC007075.1.
 
 3. Role of Genetic Mutations in Human Diseases
 
